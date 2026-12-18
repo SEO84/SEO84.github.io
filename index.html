@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" /> -->
+  <title>C N Corp. | Android Go (Baduk) AI Software &amp; Corporate Information</title>
+  <meta name="description" content="Official corporate website, developer contact details, and Privacy Policy for C N Corp., publisher of AI-powered Android Go (Baduk) training and analysis applications." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --accent-ink: #115e59;
+      --radius: 14px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent-ink);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #134e4a 100%);
+      color: #f8fafc;
+      border-radius: 18px;
+      padding: 40px 36px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(204, 251, 241, 0.14);
+      border: 1px solid rgba(153, 246, 228, 0.35);
+      color: #99f6e4;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0 0 22px;
+      max-width: 680px;
+      color: #cbd5e1;
+      font-size: 1.02rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: #14b8a6;
+      color: #042f2e;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.1);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 30px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      margin: 0 0 6px;
+      font-size: 1.32rem;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .section-subtitle {
+      margin: 0 0 22px;
+      font-size: 0.94rem;
+      color: var(--subtle);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .info-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .info-item.full {
+      grid-column: 1 / -1;
+    }
+
+    .info-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--subtle);
+      margin-bottom: 4px;
+    }
+
+    .info-value {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .feature-box {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      background: #fcfdff;
+    }
+
+    .feature-box h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      color: var(--ink);
+    }
+
+    .feature-box p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .policy-meta {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .policy-block + .policy-block {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .policy-block h3 {
+      margin: 0 0 8px;
+      font-size: 1.03rem;
+      color: var(--ink);
+    }
+
+    .policy-block p,
+    .policy-block ul {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .policy-block ul {
+      margin-top: 8px;
+      padding-left: 20px;
+    }
+
+    .policy-block li + li {
+      margin-top: 6px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: var(--subtle);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        padding: 28px 22px;
+      }
+
+      .card {
+        padding: 22px 18px;
+      }
+
+      .info-grid,
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar-inner {
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        gap: 14px;
+        font-size: 0.86rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <circle cx="5" cy="5" r="3" fill="#ffffff" />
+            <circle cx="11" cy="11" r="3" fill="#14b8a6" />
+          </svg>
+        </span>
+        <span>C N Corp.</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#company">Company</a>
+        <a href="#apps">Applications</a>
+        <a href="#privacy">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <span class="badge">Official Corporate &amp; Developer Portal</span>
+      <h1>C N Corp.</h1>
+      <p>
+        Software engineering studio developing offline-capable Android Go (Baduk) AI analysis,
+        opening drill, and whole-board judgment training applications.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#company">Corporate Details</a>
+        <a class="btn btn-secondary" href="#privacy">Privacy Policy</a>
+      </div>
+    </section>
+
+    <section id="company" class="card" aria-labelledby="company-heading">
+      <h2 id="company-heading" class="section-title">Company Information</h2>
+      <p class="section-subtitle">Official legal entity registration and developer support contact details.</p>
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="info-label">Company Name</span>
+          <span class="info-value">C N Corp.</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Business Registration Number</span>
+          <span class="info-value">617-86-02251</span>
+        </div>
+        <div class="info-item full">
+          <span class="info-label">Address</span>
+          <span class="info-value">106-3601, Centum Park, 145 Centum jungang-ro, Haeundae-gu, Busan, Republic of Korea</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Contact Email</span>
+          <span class="info-value"><a href="mailto:cncorp.support@gmail.com">cncorp.support@gmail.com</a></span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Phone</span>
+          <span class="info-value"><a href="tel:+821041920041">+82-10-4192-0041</a></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" class="card" aria-labelledby="apps-heading">
+      <h2 id="apps-heading" class="section-title">Mobile Software Focus</h2>
+      <p class="section-subtitle">Focused on high-precision Android Go (Baduk) training tools distributed via Google Play.</p>
+      <div class="feature-grid">
+        <div class="feature-box">
+          <h3>AI Position Analysis</h3>
+          <p>On-device neural network evaluation providing real-time winrate bars, score lead estimates, and top move candidates.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Opening &amp; Joseki Drills</h3>
+          <p>Interactive opening sense training with instant move-tier feedback and best-spot visual comparisons.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Whole-Board Judgment</h3>
+          <p>Timed territory counting quizzes designed to sharpen practical positional judgment and endgame evaluation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="card" aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading" class="section-title">Privacy Policy</h2>
+      <p class="section-subtitle">How C N Corp. handles data across our Android Go (Baduk) analysis applications.</p>
+      <span class="policy-meta">Last updated: December 2026</span>
+
+      <div class="policy-block">
+        <h3>1. Overview</h3>
+        <p>
+          C N Corp. (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) respects your privacy. This Privacy Policy describes how
+          information may be processed when you use the Android Go (Baduk) analysis and training applications published by C N Corp.
+        </p>
+      </div>
+
+      <div class="policy-block">
+        <h3>2. Third-Party Services Used in Our Android App</h3>
+        <p>
+          Depending on the features you choose to use within our Android Go analysis app, the application may integrate the following
+          Google services:
+        </p>
+        <ul>
+          <li>
+            <strong>Google Sign-In (Authentication):</strong> If you choose to sign in, Google Sign-In may share basic account authentication
+            information (such as your Google user identifier, display name, and email address) solely to verify your identity, sync app
+            preferences, or manage authorized access.
+          </li>
+          <li>
+            <strong>Google AdMob (Advertising):</strong> Our application may display advertisements powered by Google AdMob. AdMob may collect
+            and use device identifiers (such as the Android Advertising ID), IP address, general device diagnostics, and ad interaction data
+            to deliver and measure advertisements in accordance with Google&rsquo;s Privacy Policy.
+          </li>
+          <li>
+            <strong>Google Play Billing (Subscriptions &amp; In-App Purchases):</strong> Paid subscriptions and in-app purchases are processed
+            securely through Google Play Billing. C N Corp. does not collect, process, or store credit card numbers or banking credentials;
+            we receive only non-sensitive transaction metadata (such as purchase tokens and subscription entitlement status) needed to unlock
+            purchased features.
+          </li>
+        </ul>
+      </div>
+
+      <div class="policy-block">
+        <h3>3. How We Use Information &amp; No Sale of Personal Data</h3>
+        <p>
+          Information processed through the services above is used exclusively to operate app functionality, authenticate users, maintain
+          subscription entitlements, display ads where applicable, prevent fraud, and respond to support requests.
+          <strong>C N Corp. does not sell personal information to third parties.</strong>
+        </p>
+      </div>
+
+      <div class="policy-block">
+        <h3>4. Local Game Processing &amp; Data Security</h3>
+        <p>
+          On-device board positions, game records, and KataGo AI evaluations are processed locally on your device unless otherwise required
+          for the Google services described above. We apply reasonable technical and administrative safeguards to protect any support
+          communications or entitlement records under our control.
+        </p>
+      </div>
+
+      <div class="policy-block">
+        <h3>5. Your Choices &amp; Contact Information</h3>
+        <p>
+          You can revoke Google Sign-In access or manage ad personalization at any time through your Google Account and Android device settings,
+          and manage or cancel subscriptions directly in Google Play. If you have questions about this Privacy Policy or wish to request
+          support or account-related data deletion, please contact us at:
+        </p>
+        <ul>
+          <li><strong>Entity:</strong> C N Corp.</li>
+          <li><strong>Email:</strong> <a href="mailto:cncorp.support@gmail.com">cncorp.support@gmail.com</a></li>
+          <li><strong>Phone:</strong> +82-10-4192-0041</li>
+          <li><strong>Address:</strong> 106-3601, Centum Park, 145 Centum jungang-ro, Haeundae-gu, Busan, Republic of Korea</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 C N Corp. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="#company">Company</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
