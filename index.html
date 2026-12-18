@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="notranslate" translate="no">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google" content="notranslate" />
   <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" /> -->
   <title>C N Corp. | Android Go (Baduk) AI Software &amp; Corporate Information</title>
   <meta name="description" content="Official corporate website, developer contact details, and Privacy Policy for C N Corp., publisher of AI-powered Android Go (Baduk) training and analysis applications." />
@@ -277,6 +278,35 @@
       margin-bottom: 18px;
     }
 
+    .section-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .section-header-row .section-title {
+      margin: 0;
+    }
+
+    .lang-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      background: var(--ink);
+      color: #ffffff;
+    }
+
+    .lang-pill.kr {
+      background: var(--accent);
+    }
+
     .policy-block + .policy-block {
       margin-top: 20px;
       padding-top: 18px;
@@ -377,36 +407,41 @@
       <p>
         Software engineering studio developing offline-capable Android Go (Baduk) AI analysis,
         opening drill, and whole-board judgment training applications.
+        <br />
+        <span style="font-size: 0.92rem; color: #94a3b8;">오프라인 AI 엔진 기반 Android 바둑 분석 · 포석 훈련 · 형세판단 애플리케이션 개발사</span>
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#company">Corporate Details</a>
-        <a class="btn btn-secondary" href="#privacy">Privacy Policy (EN)</a>
-        <a class="btn btn-secondary" href="#privacy-ko">개인정보처리방침 (KR)</a>
+        <a class="btn btn-primary" href="#company">Corporate Details · 법인 정보</a>
+        <a class="btn btn-secondary" href="#privacy">Privacy Policy (English)</a>
+        <a class="btn btn-secondary" href="#privacy-ko">개인정보처리방침 (한국어)</a>
       </div>
     </section>
 
     <section id="company" class="card" aria-labelledby="company-heading">
-      <h2 id="company-heading" class="section-title">Company Information</h2>
-      <p class="section-subtitle">Official legal entity registration and developer support contact details (English Business Registration Certificate standard).</p>
+      <div class="section-header-row">
+        <h2 id="company-heading" class="section-title">Company Information · 법인 정보</h2>
+        <span class="lang-pill">ENGLISH / KR</span>
+      </div>
+      <p class="section-subtitle">Official legal entity registration and developer support contact details (영문 사업자등록증명원 기준).</p>
       <div class="info-grid">
         <div class="info-item">
-          <span class="info-label">Company Name (Legal Entity)</span>
+          <span class="info-label">Company Name · 법인명</span>
           <span class="info-value notranslate" translate="no">C N Corp.</span>
         </div>
         <div class="info-item">
-          <span class="info-label">Business Registration Number</span>
+          <span class="info-label">Business Registration No. · 사업자등록번호</span>
           <span class="info-value notranslate" translate="no">617-86-02251</span>
         </div>
         <div class="info-item full">
-          <span class="info-label">Registered Business Address</span>
+          <span class="info-label">Registered Business Address · 사업장 소재지</span>
           <span class="info-value notranslate" translate="no">106-3601, Centum Park, 145 Centum jungang-ro, Haeundae-gu, Busan, Republic of Korea</span>
         </div>
         <div class="info-item">
-          <span class="info-label">Contact Email</span>
+          <span class="info-label">Contact Email · 문의 이메일</span>
           <span class="info-value notranslate" translate="no"><a href="mailto:cncorp.support@gmail.com">cncorp.support@gmail.com</a></span>
         </div>
         <div class="info-item">
-          <span class="info-label">Phone</span>
+          <span class="info-label">Phone · 연락처</span>
           <span class="info-value notranslate" translate="no"><a href="tel:+821041920041">+82-10-4192-0041</a></span>
         </div>
       </div>
@@ -431,8 +466,11 @@
       </div>
     </section>
 
-    <section id="privacy" class="card" aria-labelledby="privacy-heading">
-      <h2 id="privacy-heading" class="section-title">Privacy Policy</h2>
+    <section id="privacy" class="card notranslate" lang="en" translate="no" aria-labelledby="privacy-heading">
+      <div class="section-header-row">
+        <h2 id="privacy-heading" class="section-title">Privacy Policy (English)</h2>
+        <span class="lang-pill">ENGLISH OFFICIAL</span>
+      </div>
       <p class="section-subtitle">How C N Corp. handles data across our Android Go (Baduk) analysis applications.</p>
       <span class="policy-meta">Last updated: December 2026</span>
 
@@ -505,8 +543,11 @@
       </div>
     </section>
 
-    <section id="privacy-ko" class="card" lang="ko" aria-labelledby="privacy-ko-heading">
-      <h2 id="privacy-ko-heading" class="section-title">개인정보처리방침 (국문 요약)</h2>
+    <section id="privacy-ko" class="card notranslate" lang="ko" translate="no" aria-labelledby="privacy-ko-heading">
+      <div class="section-header-row">
+        <h2 id="privacy-ko-heading" class="section-title">개인정보처리방침 (한국어)</h2>
+        <span class="lang-pill kr">한국어 · KOREAN</span>
+      </div>
       <p class="section-subtitle">
         <span class="notranslate" translate="no">C N Corp.</span>가 제공하는 Android 바둑 분석·훈련 애플리케이션의 개인정보 처리 기준입니다.
       </p>
