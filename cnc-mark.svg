@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img" aria-label="cnc C N Corp.">
+  <defs>
+    <clipPath id="markClip">
+      <rect width="64" height="64" rx="15" />
+    </clipPath>
+    <linearGradient id="markBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#353064" />
+      <stop offset="100%" stop-color="#25214b" />
+    </linearGradient>
+    <linearGradient id="markBand" x1="0" y1="0" x2="64" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ede9ca" />
+      <stop offset="100%" stop-color="#e5e0bc" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#markClip)">
+    <rect width="64" height="64" fill="url(#markBg)" />
+    <rect x="0" y="51.5" width="64" height="6.5" fill="url(#markBand)" />
+    <g transform="translate(8.8, 10.5) scale(0.2508)" fill="#ffffff">
+      <path d="M52 66.5 L52 56 A26 26 0 0 0 0 56 L0 96 A26 26 0 0 0 52 96 L52 84.5 L40 84.5 L40 96 A14 14 0 0 1 12 96 L12 56 A14 14 0 0 1 40 56 L40 66.5 Z" />
+      <path d="M64 122 L64 28.5 A28.5 28.5 0 0 1 121 28.5 L121 122 L109 122 L109 28.5 A16.5 16.5 0 0 0 76 28.5 L76 122 Z" />
+      <path d="M185 66.5 L185 56 A26 26 0 0 0 133 56 L133 96 A26 26 0 0 0 185 96 L185 84.5 L173 84.5 L173 96 A14 14 0 0 1 145 96 L145 56 A14 14 0 0 1 173 56 L173 66.5 Z" />
+    </g>
+  </g>
+</svg>

@@ -5,22 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google" content="notranslate" />
   <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" /> -->
-  <title>C N Corp. | Android Go (Baduk) AI Software &amp; Corporate Information</title>
-  <meta name="description" content="Official corporate website, developer contact details, and Privacy Policy for C N Corp., publisher of AI-powered Android Go (Baduk) training and analysis applications." />
+  <title>C N Corp. | Mobile &amp; AI Software Studio &amp; Corporate Information</title>
+  <meta name="description" content="Official corporate website, developer contact details, and Privacy Policy for C N Corp. (센텀상운(주) / C &amp; Corporation), developer of mobile and AI-powered applications including Android Go (Baduk) analysis software." />
+  <link rel="icon" type="image/svg+xml" href="cnc-mark.svg" />
   <style>
     :root {
       --bg: #f8fafc;
       --surface: #ffffff;
       --surface-alt: #f1f5f9;
-      --ink: #0f172a;
+      --ink: #1e1b3a;
       --muted: #475569;
       --subtle: #64748b;
       --border: #e2e8f0;
-      --accent: #0f766e;
-      --accent-soft: #ccfbf1;
-      --accent-ink: #115e59;
+      --accent: #353064;
+      --accent-soft: #f2efd5;
+      --accent-ink: #25214b;
       --radius: 14px;
-      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.04);
+      --shadow: 0 1px 3px rgba(30, 27, 58, 0.08), 0 10px 28px rgba(30, 27, 58, 0.06);
     }
 
     * {
@@ -83,14 +84,15 @@
     }
 
     .brand-mark {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      background: var(--ink);
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      overflow: hidden;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(37, 33, 75, 0.22);
     }
 
     .nav-links {
@@ -116,21 +118,45 @@
     }
 
     .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #134e4a 100%);
+      background: linear-gradient(135deg, #25214b 0%, #353064 58%, #1f1b3f 100%);
       color: #f8fafc;
       border-radius: 18px;
-      padding: 40px 36px;
+      padding: 36px 34px;
       box-shadow: var(--shadow);
       margin-bottom: 28px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(220px, 280px);
+      align-items: center;
+      gap: 28px;
+    }
+
+    .hero-plaque {
+      width: 100%;
+      max-width: 280px;
+      margin: 0 auto;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(242, 239, 213, 0.28);
+      box-shadow: 0 14px 32px rgba(10, 8, 28, 0.42);
+      background: #25214b;
+    }
+
+    .hero-plaque svg {
+      display: block;
+      width: 100%;
+      height: auto;
     }
 
     .badge {
       display: inline-block;
       padding: 4px 11px;
       border-radius: 999px;
-      background: rgba(204, 251, 241, 0.14);
-      border: 1px solid rgba(153, 246, 228, 0.35);
-      color: #99f6e4;
+      background: rgba(242, 239, 213, 0.14);
+      border: 1px solid rgba(242, 239, 213, 0.35);
+      color: #f2efd5;
       font-size: 0.78rem;
       font-weight: 600;
       letter-spacing: 0.03em;
@@ -139,23 +165,30 @@
     }
 
     .hero h1 {
-      margin: 0 0 12px;
+      margin: 0 0 8px;
       font-size: clamp(1.75rem, 3.2vw, 2.35rem);
-      line-height: 1.22;
+      line-height: 1.2;
       letter-spacing: -0.02em;
     }
 
-    .hero p {
+    .hero-subbrand {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #e5e0bc;
+      margin: 0 0 14px;
+    }
+
+    .hero p.hero-desc {
       margin: 0 0 22px;
-      max-width: 680px;
-      color: #cbd5e1;
-      font-size: 1.02rem;
+      max-width: 620px;
+      color: #e2e8f0;
+      font-size: 0.98rem;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
     }
 
     .btn {
@@ -164,7 +197,7 @@
       justify-content: center;
       padding: 10px 18px;
       border-radius: 10px;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 600;
       transition: transform 0.15s ease, opacity 0.15s ease;
     }
@@ -176,8 +209,8 @@
     }
 
     .btn-primary {
-      background: #14b8a6;
-      color: #042f2e;
+      background: #f2efd5;
+      color: #232042;
     }
 
     .btn-secondary {
@@ -364,8 +397,13 @@
       }
 
       .info-grid,
-      .feature-grid {
+      .feature-grid,
+      .hero-grid {
         grid-template-columns: 1fr;
+      }
+
+      .hero-plaque {
+        max-width: 240px;
       }
 
       .topbar-inner {
@@ -384,9 +422,21 @@
     <div class="topbar-inner">
       <a class="brand" href="#top">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <circle cx="5" cy="5" r="3" fill="#ffffff" />
-            <circle cx="11" cy="11" r="3" fill="#14b8a6" />
+          <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
+            <defs>
+              <clipPath id="navMarkClip">
+                <rect width="64" height="64" rx="15" />
+              </clipPath>
+            </defs>
+            <g clip-path="url(#navMarkClip)">
+              <rect width="64" height="64" fill="#2c2757" />
+              <rect x="0" y="51.5" width="64" height="6.5" fill="#ede9ca" />
+              <g transform="translate(8.8, 10.5) scale(0.2508)" fill="#ffffff">
+                <path d="M52 66.5 L52 56 A26 26 0 0 0 0 56 L0 96 A26 26 0 0 0 52 96 L52 84.5 L40 84.5 L40 96 A14 14 0 0 1 12 96 L12 56 A14 14 0 0 1 40 56 L40 66.5 Z" />
+                <path d="M64 122 L64 28.5 A28.5 28.5 0 0 1 121 28.5 L121 122 L109 122 L109 28.5 A16.5 16.5 0 0 0 76 28.5 L76 122 Z" />
+                <path d="M185 66.5 L185 56 A26 26 0 0 0 133 56 L133 96 A26 26 0 0 0 185 96 L185 84.5 L173 84.5 L173 96 A14 14 0 0 1 145 96 L145 56 A14 14 0 0 1 173 56 L173 66.5 Z" />
+              </g>
+            </g>
           </svg>
         </span>
         <span class="notranslate" translate="no">C N Corp.</span>
@@ -402,18 +452,47 @@
 
   <main id="top" class="container">
     <section class="hero">
-      <span class="badge">Official Corporate &amp; Developer Portal</span>
-      <h1 class="notranslate" translate="no">C N Corp.</h1>
-      <p>
-        Software engineering studio developing offline-capable Android Go (Baduk) AI analysis,
-        opening drill, and whole-board judgment training applications.
-        <br />
-        <span style="font-size: 0.92rem; color: #94a3b8;">오프라인 AI 엔진 기반 Android 바둑 분석 · 포석 훈련 · 형세판단 애플리케이션 개발사</span>
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#company">Corporate Details · 법인 정보</a>
-        <a class="btn btn-secondary" href="#privacy">Privacy Policy (English)</a>
-        <a class="btn btn-secondary" href="#privacy-ko">개인정보처리방침 (한국어)</a>
+      <div class="hero-grid">
+        <div>
+          <span class="badge">Official Corporate &amp; Developer Portal</span>
+          <h1 class="notranslate" translate="no">C N Corp.</h1>
+          <div class="hero-subbrand">센텀상운(주) &middot; C &amp; Corporation</div>
+          <p class="hero-desc">
+            Mobile &amp; AI software studio developing intelligent consumer utilities and Android Go (Baduk) analysis applications.
+            <br />
+            <span style="font-size: 0.9rem; color: #cbd5e1;">모바일 유틸리티 및 오프라인 AI 기반 Android 바둑 분석·훈련 애플리케이션 개발 법인</span>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#company">Corporate Details · 법인 정보</a>
+            <a class="btn btn-secondary" href="#privacy">Privacy Policy (English)</a>
+            <a class="btn btn-secondary" href="#privacy-ko">개인정보처리방침 (한국어)</a>
+          </div>
+        </div>
+        <div class="hero-plaque">
+          <svg viewBox="0 0 400 300" fill="none" role="img" aria-label="cnc 센텀상운(주) C &amp; Corporation 공식 로고">
+            <defs>
+              <linearGradient id="heroPlaqueBg" x1="0" y1="0" x2="0" y2="300" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#353064" />
+                <stop offset="55%" stop-color="#2c2757" />
+                <stop offset="100%" stop-color="#25214b" />
+              </linearGradient>
+              <linearGradient id="heroIvoryBand" x1="0" y1="207" x2="400" y2="271" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ede9ca" />
+                <stop offset="50%" stop-color="#f2efd5" />
+                <stop offset="100%" stop-color="#e5e0bc" />
+              </linearGradient>
+            </defs>
+            <rect width="400" height="300" fill="url(#heroPlaqueBg)" />
+            <g transform="translate(107.5, 61)" fill="#ffffff">
+              <path d="M52 66.5 L52 56 A26 26 0 0 0 0 56 L0 96 A26 26 0 0 0 52 96 L52 84.5 L40 84.5 L40 96 A14 14 0 0 1 12 96 L12 56 A14 14 0 0 1 40 56 L40 66.5 Z" />
+              <path d="M64 122 L64 28.5 A28.5 28.5 0 0 1 121 28.5 L121 122 L109 122 L109 28.5 A16.5 16.5 0 0 0 76 28.5 L76 122 Z" />
+              <path d="M185 66.5 L185 56 A26 26 0 0 0 133 56 L133 96 A26 26 0 0 0 185 96 L185 84.5 L173 84.5 L173 96 A14 14 0 0 1 145 96 L145 56 A14 14 0 0 1 173 56 L173 66.5 Z" />
+            </g>
+            <rect x="0" y="207" width="400" height="64" fill="url(#heroIvoryBand)" />
+            <text x="200" y="234" text-anchor="middle" fill="#232042" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="23.5" font-weight="800" letter-spacing="0.8">센텀상운(주)</text>
+            <text x="200" y="258.5" text-anchor="middle" fill="#2a274d" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="600" letter-spacing="0.2">C &amp; Corporation</text>
+          </svg>
+        </div>
       </div>
     </section>
 
