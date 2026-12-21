@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google" content="notranslate" />
   <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" /> -->
-  <title>C N Corp. | Mobile &amp; AI Software Studio &amp; Corporate Information</title>
-  <meta name="description" content="Official corporate website, developer contact details, and Privacy Policy for C N Corp., developer of mobile and AI-powered applications including Android Go (Baduk) analysis software." />
+  <title>C N Corp. | Mobile &amp; AI Software Studio</title>
+  <meta name="description" content="Official corporate website, application portfolio, developer verification details, and Privacy Policy for C N Corp., publisher of AI-powered Go (Baduk) applications for Android including GoNext." />
   <link rel="icon" type="image/svg+xml" href="cnc-mark.svg" />
   <style>
     :root {
@@ -97,8 +97,10 @@
 
     .nav-links {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 20px;
+      justify-content: flex-end;
+      gap: 10px 20px;
       font-size: 0.92rem;
       font-weight: 500;
     }
@@ -269,6 +271,113 @@
       color: var(--muted);
     }
 
+    .app-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    .app-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      background: #fcfdff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .app-card.featured {
+      border-color: rgba(53, 48, 100, 0.22);
+      background: linear-gradient(180deg, #ffffff 0%, #f8f9ff 100%);
+    }
+
+    .app-card-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .app-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 13px;
+      background: #111827;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(17, 24, 39, 0.16);
+    }
+
+    .app-title {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .app-tagline {
+      margin: 2px 0 0;
+      font-size: 0.86rem;
+      color: var(--subtle);
+      font-weight: 500;
+    }
+
+    .app-desc {
+      margin: 12px 0 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .app-bullets {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .app-bullets li + li {
+      margin-top: 5px;
+    }
+
+    .app-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .store-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: var(--surface-alt);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    .store-pill.soon {
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      border-color: rgba(53, 48, 100, 0.18);
+    }
+
+    .hero-tagline {
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: #f2efd5;
+    }
+
     .policy-meta {
       display: inline-block;
       padding: 4px 10px;
@@ -357,26 +466,49 @@
     }
 
     @media (max-width: 720px) {
+      .container {
+        padding: 22px 14px 48px;
+      }
+
       .hero {
-        padding: 28px 22px;
+        padding: 24px 18px;
+      }
+
+      .hero-actions .btn {
+        padding: 9px 14px;
+        font-size: 0.84rem;
       }
 
       .card {
-        padding: 22px 18px;
+        padding: 20px 16px;
       }
 
       .info-grid,
-      .feature-grid {
-        grid-template-columns: 1fr;
+      .feature-grid,
+      .app-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .app-card,
+      .card,
+      .info-item,
+      .policy-block p,
+      .policy-block li {
+        min-width: 0;
+        overflow-wrap: anywhere;
       }
 
       .topbar-inner {
         flex-wrap: wrap;
+        padding: 12px 14px;
+        gap: 10px;
       }
 
       .nav-links {
-        gap: 14px;
-        font-size: 0.86rem;
+        width: 100%;
+        justify-content: flex-start;
+        gap: 8px 14px;
+        font-size: 0.84rem;
       }
     }
   </style>
@@ -398,8 +530,8 @@
         <span class="notranslate" translate="no">C N Corp.</span>
       </a>
       <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#apps">Apps</a>
         <a href="#company">Company</a>
-        <a href="#apps">Applications</a>
         <a href="#privacy">Privacy Policy</a>
         <a href="#privacy-ko">국문 안내</a>
       </nav>
@@ -408,17 +540,91 @@
 
   <main id="top" class="container">
     <section class="hero">
-      <span class="badge">Official Corporate &amp; Developer Portal</span>
+      <span class="badge">Mobile &amp; AI Software Studio</span>
       <h1 class="notranslate" translate="no">C N Corp.</h1>
+      <div class="hero-tagline">Intelligent Apps. Smarter Experiences.</div>
       <p class="hero-desc">
-        Mobile &amp; AI software studio developing intelligent consumer utilities and Android Go (Baduk) analysis applications.
+        Software company building AI-powered mobile applications and everyday utility software designed for reliability, speed, and clarity on Android.
         <br />
-        <span style="font-size: 0.9rem; color: #cbd5e1;">모바일 유틸리티 및 오프라인 AI 기반 Android 바둑 분석·훈련 애플리케이션 개발 법인</span>
+        <span style="font-size: 0.9rem; color: #cbd5e1;">일상과 지능적인 플레이를 위한 모바일 · AI 애플리케이션 개발 기업</span>
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#company">Corporate Details · 법인 정보</a>
-        <a class="btn btn-secondary" href="#privacy">Privacy Policy (English)</a>
-        <a class="btn btn-secondary" href="#privacy-ko">개인정보처리방침 (한국어)</a>
+        <a class="btn btn-primary" href="#apps">Our Applications · 출시 앱</a>
+        <a class="btn btn-secondary" href="#company">Company Info · 법인 정보</a>
+        <a class="btn btn-secondary" href="#privacy">Privacy Policy (EN)</a>
+        <a class="btn btn-secondary" href="#privacy-ko">개인정보처리방침 (KR)</a>
+      </div>
+    </section>
+
+    <section id="apps" class="card" aria-labelledby="apps-heading">
+      <div class="section-header-row">
+        <h2 id="apps-heading" class="section-title">Our Applications · 주요 서비스</h2>
+        <span class="lang-pill">PORTFOLIO</span>
+      </div>
+      <p class="section-subtitle">Flagship products and upcoming software developed by <span class="notranslate" translate="no">C N Corp.</span> (자사 서비스 포트폴리오)</p>
+
+      <div class="app-grid">
+        <article class="app-card featured">
+          <div>
+            <div class="app-card-head">
+              <div class="app-icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                  <circle cx="12" cy="20" r="6" fill="#1e293b" stroke="#64748b" stroke-width="1.4" />
+                  <circle cx="22" cy="12" r="5" fill="#f8fafc" />
+                  <path d="M7 29C16 26 23 21 29 9" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" />
+                  <path d="M23.5 9.5L29.5 8.2L29.2 14.5" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="app-title notranslate" translate="no">GoNext</h3>
+                <p class="app-tagline">AI Go (Baduk) Training &amp; Analysis for Android</p>
+              </div>
+            </div>
+            <p class="app-desc">
+              On-device KataGo neural engine analysis and structured training modes engineered for Android smartphones and foldables.
+              <br />
+              <span style="font-size: 0.86rem; color: var(--subtle);">온디바이스 AI 엔진 기반 실전 포석 훈련 · 형세판단 · 무제한 반상 연구 앱</span>
+            </p>
+            <ul class="app-bullets">
+              <li>Real-time winrate bar, score lead estimates, and candidate moves</li>
+              <li>Interactive Opening &amp; Joseki drills with accuracy tiers and blue-spot hints</li>
+              <li>Timed Whole-Board territory judgment training with zero cloud latency</li>
+            </ul>
+          </div>
+          <div class="app-footer">
+            <span class="store-pill">Android App</span>
+            <span class="store-pill soon">Google Play · Coming Soon</span>
+          </div>
+        </article>
+
+        <article class="app-card">
+          <div>
+            <div class="app-card-head">
+              <div class="app-icon" style="background: #2c2757;" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 64 64" fill="none">
+                  <g transform="translate(7.5, 15.8) scale(0.265)" fill="#ffffff">
+                    <path d="M52 66.5 L52 56 A26 26 0 0 0 0 56 L0 96 A26 26 0 0 0 52 96 L52 84.5 L40 84.5 L40 96 A14 14 0 0 1 12 96 L12 56 A14 14 0 0 1 40 56 L40 66.5 Z" />
+                    <path d="M64 122 L64 28.5 A28.5 28.5 0 0 1 121 28.5 L121 122 L109 122 L109 28.5 A16.5 16.5 0 0 0 76 28.5 L76 122 Z" />
+                    <path d="M185 66.5 L185 56 A26 26 0 0 0 133 56 L133 96 A26 26 0 0 0 185 96 L185 84.5 L173 84.5 L173 96 A14 14 0 0 1 145 96 L145 56 A14 14 0 0 1 173 56 L173 66.5 Z" />
+                  </g>
+                </svg>
+              </div>
+              <div>
+                <h3 class="app-title">More Mobile &amp; AI Services</h3>
+                <p class="app-tagline">Everyday Utilities &amp; AI Productivity</p>
+              </div>
+            </div>
+            <p class="app-desc">
+              Beyond GoNext, <span class="notranslate" translate="no">C N Corp.</span> is developing additional practical mobile tools across productivity, translation, and everyday AI assistance.
+              <br />
+              <span style="font-size: 0.86rem; color: var(--subtle);">생산성·생활 편의·실용 AI 분야의 신규 모바일 서비스를 순차 출시할 예정입니다.</span>
+            </p>
+          </div>
+          <div class="app-footer">
+            <span class="store-pill">Multi-App Studio</span>
+            <span class="store-pill">In Development</span>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -452,92 +658,99 @@
       </div>
     </section>
 
-    <section id="apps" class="card" aria-labelledby="apps-heading">
-      <h2 id="apps-heading" class="section-title">Mobile Software Focus</h2>
-      <p class="section-subtitle">Focused on high-precision Android Go (Baduk) training tools distributed via Google Play.</p>
-      <div class="feature-grid">
-        <div class="feature-box">
-          <h3>AI Position Analysis</h3>
-          <p>On-device neural network evaluation providing real-time winrate bars, score lead estimates, and top move candidates.</p>
-        </div>
-        <div class="feature-box">
-          <h3>Opening &amp; Joseki Drills</h3>
-          <p>Interactive opening sense training with instant move-tier feedback and best-spot visual comparisons.</p>
-        </div>
-        <div class="feature-box">
-          <h3>Whole-Board Judgment</h3>
-          <p>Timed territory counting quizzes designed to sharpen practical positional judgment and endgame evaluation.</p>
-        </div>
-      </div>
-    </section>
-
     <section id="privacy" class="card notranslate" lang="en" translate="no" aria-labelledby="privacy-heading">
       <div class="section-header-row">
         <h2 id="privacy-heading" class="section-title">Privacy Policy (English)</h2>
         <span class="lang-pill">ENGLISH OFFICIAL</span>
       </div>
-      <p class="section-subtitle">How C N Corp. handles data across our Android Go (Baduk) analysis applications.</p>
+      <p class="section-subtitle">How C N Corp. handles data across our mobile applications for Android, including GoNext.</p>
       <span class="policy-meta">Last updated: December 2026</span>
 
       <div class="policy-block">
         <h3>1. Overview</h3>
         <p>
           C N Corp. (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) respects your privacy. This Privacy Policy describes how
-          information may be processed when you use the Android Go (Baduk) analysis and training applications published by C N Corp.
+          information is handled when you use mobile applications published by C N Corp. for Android, including our AI-powered Go (Baduk)
+          analysis and training application <strong>GoNext</strong>.
         </p>
       </div>
 
       <div class="policy-block">
-        <h3>2. Third-Party Services Used in Our Android App</h3>
+        <h3>2. Data Processing &amp; Application Features</h3>
         <p>
-          Depending on the features you choose to use within our Android Go analysis app, the application may integrate the following
-          Google services:
+          Our applications are engineered for privacy-first, local execution:
         </p>
         <ul>
           <li>
-            <strong>Google Sign-In (Authentication):</strong> If you choose to sign in, Google Sign-In may share basic account authentication
-            information (such as your Google user identifier, display name, and email address) solely to verify your identity, sync app
-            preferences, or manage authorized access.
+            <strong>On-Device Profile &amp; Preferences:</strong> In GoNext, you may choose a local Google account identifier via the Android
+            system account picker, enter an email locally, or continue as a guest solely to separate your saved preferences (language, ruleset,
+            AI model, and compute mode) on your device. C N Corp. does not upload your email address, account profile, board records, or training
+            history to any company server.
           </li>
           <li>
-            <strong>Google AdMob (Advertising):</strong> Our application may display advertisements powered by Google AdMob. AdMob may collect
-            and use device identifiers (such as the Android Advertising ID), IP address, general device diagnostics, and ad interaction data
-            to deliver and measure advertisements in accordance with Google&rsquo;s Privacy Policy.
+            <strong>On-Device AI &amp; Game Data:</strong> Board states, move histories, and KataGo AI evaluations are processed locally on your
+            device.
           </li>
           <li>
-            <strong>Google Play Billing (Subscriptions &amp; In-App Purchases):</strong> Paid subscriptions and in-app purchases are processed
-            securely through Google Play Billing. C N Corp. does not collect, process, or store credit card numbers or banking credentials;
-            we receive only non-sensitive transaction metadata (such as purchase tokens and subscription entitlement status) needed to unlock
-            purchased features.
+            <strong>Advertising &amp; In-App Billing (Disabled in Current Testing Builds):</strong> In pre-release or testing versions where
+            advertising and paid subscriptions are disabled, no advertisements are served and no payment transactions are processed. If Google
+            AdMob or Google Play Billing is enabled in future commercial releases, Google AdMob may process advertising identifiers (such as
+            the Android Advertising ID) and diagnostics in accordance with Google&rsquo;s Privacy Policy, and Google Play processes all billing
+            transactions securely without C N Corp. collecting or storing payment card details.
           </li>
         </ul>
       </div>
 
       <div class="policy-block">
-        <h3>3. How We Use Information &amp; No Sale of Personal Data</h3>
+        <h3>3. Purpose of Use &amp; No Sale of Personal Data</h3>
         <p>
-          Information processed through the services above is used exclusively to operate app functionality, authenticate users, maintain
-          subscription entitlements, display ads where applicable, prevent fraud, and respond to support requests.
+          Any information stored locally on your device or received when you contact support is used solely to operate app functionality,
+          remember your local settings, maintain purchase entitlements when enabled, and respond to your inquiries.
           <strong>C N Corp. does not sell personal information to third parties.</strong>
         </p>
       </div>
 
       <div class="policy-block">
-        <h3>4. Local Game Processing &amp; Data Security</h3>
+        <h3>4. Data Retention &amp; Security</h3>
         <p>
-          On-device board positions, game records, and KataGo AI evaluations are processed locally on your device unless otherwise required
-          for the Google services described above. <span class="notranslate" translate="no">C N Corp.</span> applies reasonable technical and administrative safeguards
-          to protect all support communications and entitlement records under <span class="notranslate" translate="no">C N Corp.</span>&rsquo;s control.
+          On-device preferences, profile selections, and training statistics remain strictly on your device until you sign out, clear app data,
+          or uninstall the application. Support correspondence sent directly to
+          <a class="notranslate" translate="no" href="mailto:cncorp.support@gmail.com">cncorp.support@gmail.com</a> is retained only for as
+          long as necessary to resolve your request and is deleted within 1 year unless retention is required by law.
+          <span class="notranslate" translate="no">C N Corp.</span> applies reasonable technical and administrative safeguards to protect all
+          support communications and records under <span class="notranslate" translate="no">C N Corp.</span>&rsquo;s control.
         </p>
       </div>
 
       <div class="policy-block">
-        <h3>5. Your Choices &amp; Contact Information</h3>
+        <h3>5. Data Deletion Procedure</h3>
+        <p>You have full control over your local and support data at any time:</p>
+        <ul>
+          <li>
+            <strong>Local App Data:</strong> Sign out inside the app&rsquo;s Settings menu, use Android &ldquo;Clear Storage / Clear Data&rdquo;,
+            or uninstall the application to permanently erase all local profiles and training records from your device.
+          </li>
+          <li>
+            <strong>Support &amp; Inquiry Records:</strong> To request deletion of any support emails or correspondence held by
+            <span class="notranslate" translate="no">C N Corp.</span>, send an email to
+            <a class="notranslate" translate="no" href="mailto:cncorp.support@gmail.com">cncorp.support@gmail.com</a> with the subject
+            <code>[Data Deletion Request]</code>. We will verify and complete deletion within <strong>7 business days</strong>.
+          </li>
+        </ul>
+      </div>
+
+      <div class="policy-block">
+        <h3>6. Children&rsquo;s Privacy</h3>
         <p>
-          You can revoke Google Sign-In access or manage ad personalization at any time through your Google Account and Android device settings,
-          and manage or cancel subscriptions directly in Google Play. If you have questions about this Privacy Policy or wish to request
-          support or account-related data deletion, please contact <span class="notranslate" translate="no">C N Corp.</span> at:
+          Our applications are intended for general audiences and are not directed to children under the age of 13 (or the minimum age required
+          by applicable local law). <span class="notranslate" translate="no">C N Corp.</span> does not knowingly collect personal information
+          from children. If a parent or guardian believes a child has provided personal information via support email, please contact
+          <a class="notranslate" translate="no" href="mailto:cncorp.support@gmail.com">cncorp.support@gmail.com</a> so we can promptly delete it.
         </p>
+      </div>
+
+      <div class="policy-block">
+        <h3>7. Contact Information</h3>
         <ul>
           <li><strong>Entity:</strong> <span class="notranslate" translate="no">C N Corp.</span></li>
           <li><strong>Business Registration Number:</strong> <span class="notranslate" translate="no">617-86-02251</span></li>
@@ -554,45 +767,78 @@
         <span class="lang-pill kr">한국어 · KOREAN</span>
       </div>
       <p class="section-subtitle">
-        <span class="notranslate" translate="no">C N Corp.</span>가 제공하는 Android 바둑 분석·훈련 애플리케이션의 개인정보 처리 기준입니다.
+        <span class="notranslate" translate="no">C N Corp.</span>가 제공하는 GoNext 및 모바일 애플리케이션의 개인정보 처리 기준입니다.
       </p>
       <span class="policy-meta">최종 업데이트: 2026년 12월 (Last updated: December 2026)</span>
 
       <div class="policy-block">
         <h3>1. 개요</h3>
         <p>
-          <span class="notranslate" translate="no">C N Corp.</span>(이하 &ldquo;당사&rdquo;)는 이용자의 개인정보 보호를 중요하게 생각하며, 당사가 제공하는
-          Android 바둑 분석 및 훈련 앱에서 처리되는 정보의 범위와 보호 원칙을 본 방침을 통해 안내합니다.
+          <span class="notranslate" translate="no">C N Corp.</span>(이하 &ldquo;당사&rdquo;)는 이용자의 개인정보 보호를 중요하게 생각하며,
+          당사가 제공하는 Android용 바둑(Go) AI 분석·훈련 앱 <strong>GoNext</strong> 및 기타 모바일 서비스의 데이터 처리 원칙을 안내합니다.
         </p>
       </div>
 
       <div class="policy-block">
-        <h3>2. 앱 내 연동 Google 서비스</h3>
+        <h3>2. 데이터 처리 및 서비스 기능 안내</h3>
         <ul>
-          <li><strong>Google Sign-In (인증):</strong> 사용자가 로그인을 선택하는 경우 계정 식별, 설정 동기화 및 접근 권한 확인 목적에 한해 기본 계정 인증 정보(Google 사용자 ID, 이름, 이메일 등)를 처리할 수 있습니다.</li>
-          <li><strong>Google AdMob (광고):</strong> 광고 제공 및 성과 측정을 위해 Google AdMob이 Google 개인정보처리방침에 따라 광고 ID(ADID), IP 주소, 기기 진단 정보 및 광고 상호작용 데이터를 수집·이용할 수 있습니다.</li>
-          <li><strong>Google Play Billing (구독 결제):</strong> 유료 구독 및 인앱 결제는 Google Play 결제 시스템을 통해 처리되며, 당사는 카드 번호 등 민감한 결제 정보를 직접 수집하거나 저장하지 않고 구매 토큰 및 구독 권한 상태만 확인합니다.</li>
+          <li>
+            <strong>기기 내 로컬 계정 설정 저장:</strong> GoNext에서 사용자가 Android 기기 계정 선택 또는 이메일 입력/게스트 모드를 이용하는 경우,
+            언어·바둑 규칙·AI 모델 설정을 구분하기 위해 <strong>사용자 기기 내부에만 로컬 저장</strong>되며 당사 외부 서버로 이메일이나 개인정보를 전송·수집하지 않습니다.
+          </li>
+          <li>
+            <strong>온디바이스 AI 및 대국 데이터:</strong> 대국 기보, 반상 상태 및 KataGo AI 분석 데이터는 기기 내부에서 로컬로 처리됩니다.
+          </li>
+          <li>
+            <strong>광고 및 인앱 결제(현재 테스트 버전 비활성화):</strong> 광고 및 정기 결제가 비활성화된 버전에서는 광고가 노출되지 않으며 결제 데이터도 수집되지 않습니다.
+            추후 정식 버전에 Google AdMob 또는 Google Play 결제가 활성화되는 경우, AdMob은 Google 개인정보처리방침에 따라 광고 ID(ADID) 및 진단 정보를 처리할 수 있으며
+            결제는 Google Play 결제 시스템을 통해 안전하게 처리됩니다(당사는 카드 정보 등 민감한 결제 정보를 직접 수집·보관하지 않습니다).
+          </li>
         </ul>
       </div>
 
       <div class="policy-block">
-        <h3>3. 개인정보 이용 목적 및 제3자 판매 금지</h3>
+        <h3>3. 이용 목적 및 제3자 판매 금지</h3>
         <p>
-          수집·전달되는 정보는 앱 기능 제공, 인증 및 구독 권한 유지, 광고 운영, 부정 이용 방지 및 고객 문의 응대에만 사용됩니다.
+          기기 내 로컬 설정 정보 및 고객 문의 응대를 위해 전달받은 연락처 정보는 앱 기능 제공, 문의 답변 및 권리 확인 목적에만 사용됩니다.
           <strong><span class="notranslate" translate="no">C N Corp.</span>는 이용자의 개인정보를 제3자에게 판매하지 않습니다.</strong>
         </p>
       </div>
 
       <div class="policy-block">
-        <h3>4. 기기 내 로컬 처리 및 데이터 보안</h3>
+        <h3>4. 데이터 보관 기간 및 보안 조치</h3>
         <p>
-          대국 기보, 반상 상태 및 KataGo AI 수읽기 분석 데이터는 위 Google 서비스 연동에 필요한 경우를 제외하고 사용자의 기기 내에서 로컬로 처리됩니다.
-          <span class="notranslate" translate="no">C N Corp.</span>는 당사가 관리하는 모든 고객 지원 문의 내역 및 결제 권한 기록을 안전하게 보호하기 위해 합리적인 기술적·관리적 보호 조치를 적용합니다.
+          앱 내부 설정, 기보 및 훈련 기록은 이용자 기기 내에만 보관되며 앱 내 로그아웃, 앱 데이터 삭제 또는 앱 삭제 시 즉시 파기됩니다.
+          고객 지원 이메일(<a class="notranslate" translate="no" href="mailto:cncorp.support@gmail.com">cncorp.support@gmail.com</a>)로 접수된 문의 내역은
+          처리 완료 후 관련 법령상 보관 의무가 없는 한 최대 1년 이내에 파기합니다.
+          <span class="notranslate" translate="no">C N Corp.</span>는 당사가 관리하는 모든 고객 지원 문의 및 기록을 안전하게 보호하기 위해 합리적인 기술적·관리적 보호 조치를 적용합니다.
         </p>
       </div>
 
       <div class="policy-block">
-        <h3>5. 사업자 정보 및 문의처</h3>
+        <h3>5. 데이터 삭제 절차</h3>
+        <ul>
+          <li>
+            <strong>기기 내 데이터 직접 삭제:</strong> 앱 설정에서 로그아웃하거나 Android 기기 설정 &rarr; 애플리케이션 &rarr; 저장공간 데이터 삭제 또는 앱 삭제를 실행하면 모든 로컬 설정과 기록이 즉시 삭제됩니다.
+          </li>
+          <li>
+            <strong>문의 내역 삭제 요청:</strong> 당사에 발송한 이메일 지원 내역 등의 삭제를 원하시는 경우, 제목에 <code>[데이터 삭제 요청]</code>을 기재해
+            <a class="notranslate" translate="no" href="mailto:cncorp.support@gmail.com">cncorp.support@gmail.com</a> 으로 요청해 주시면 영업일 기준 <strong>7일 이내</strong>에 처리 및 회신드립니다.
+          </li>
+        </ul>
+      </div>
+
+      <div class="policy-block">
+        <h3>6. 아동 개인정보 보호</h3>
+        <p>
+          당사의 애플리케이션은 일반 이용자를 대상으로 하며, 만 13세 미만(또는 거주 국가의 법정 최소 연령 미만) 아동을 대상으로 설계되지 않았습니다.
+          <span class="notranslate" translate="no">C N Corp.</span>는 아동의 개인정보를 고의로 수집하지 않으며, 아동이 지원 이메일 등으로 정보를 전달한 사실을
+          보호자가 인지한 경우 <a class="notranslate" translate="no" href="mailto:cncorp.support@gmail.com">cncorp.support@gmail.com</a> 으로 연락주시면 즉시 삭제하겠습니다.
+        </p>
+      </div>
+
+      <div class="policy-block">
+        <h3>7. 사업자 정보 및 문의처</h3>
         <ul>
           <li><strong>법인명:</strong> <span class="notranslate" translate="no">C N Corp.</span></li>
           <li><strong>사업자등록번호:</strong> <span class="notranslate" translate="no">617-86-02251</span></li>
@@ -606,6 +852,7 @@
     <footer>
       <span class="notranslate" translate="no">&copy; 2026 C N Corp. All rights reserved.</span>
       <div class="footer-links">
+        <a href="#apps">Apps</a>
         <a href="#company">Company</a>
         <a href="#privacy">Privacy Policy (EN)</a>
         <a href="#privacy-ko">개인정보처리방침 (KR)</a>
